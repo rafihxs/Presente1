@@ -1,0 +1,19 @@
+NOSSO NATAL — Nosso amor
+
+Arquivos do site:
+  index.html — história e capítulos
+  style.css — design responsivo e animações
+  script.js — interações, minijogos e contadores
+  jogo.html, jogo.css, jogo.js — aventura de plataforma
+
+PUBLICAR NO GITHUB PAGES
+1. Extraia o ZIP.
+2. Envie todos os seis arquivos HTML/CSS/JS à raiz de um repositório.
+3. Em Settings > Pages, selecione Deploy from a branch, main, / (root), e salve.
+4. Abra o endereço fornecido pelo GitHub e compartilhe se desejar.
+
+O site não requer bibliotecas ou serviços externos. Para testar localmente, abra index.html em um navegador ou use um servidor local, por exemplo o Live Server no VS Code.
+
+A música instrumental é sintetizada pelo navegador; não inclui a música específica do casal porque o áudio não foi fornecido. Os presentes de 2027 usam o relógio do aparelho, sem proteção contra mudança de data. As respostas escritas não são enviadas nem armazenadas automaticamente; a pessoa pode baixá-las como arquivo de texto. O progresso de leitura, árvore, mala e metas é salvo no navegador quando disponível. O jogo de plataforma tem checkpoints durante a sessão.
+
+Atenção: GitHub Pages geralmente torna o conteúdo do site acessível publicamente; não adicione informações privadas sem consentimento.
